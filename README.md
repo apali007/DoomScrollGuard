@@ -2,6 +2,8 @@
 
 > 📱 **Building the iOS version?** Read [docs/IOS_SPEC.md](docs/IOS_SPEC.md) first.
 
+> 💻 **Using Chrome on a computer?** See the extension in [chrome/](chrome/README.md).
+
 An Android app that notices when you've been doomscrolling and gently helps you stop.
 
 Instead of hard blocks (which people uninstall), it escalates:

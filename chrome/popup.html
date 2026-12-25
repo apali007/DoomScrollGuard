@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Doom Breaker</title>
+<link rel="icon" href="icons/32.png">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main>
+  <header><img src="icons/48.png" alt="" width="36" height="36"><h1>Doom Breaker</h1></header>
+  <p id="status" role="status"></p>
+  <section>
+    <h2>Today</h2>
+    <p><strong id="today"></strong> <span id="goalText"></span></p>
+    <div class="bar"><div id="bar"></div></div>
+    <ul id="bySite"></ul>
+    <p id="left"></p>
+  </section>
+  <section>
+    <h2>Last 7 days</h2>
+    <div id="week"></div>
+    <p class="hint">Minutes per day. Green = within your goal.</p>
+  </section>
+  <section>
+    <h2>Sites to watch</h2>
+    <div id="sites"></div>
+  </section>
+  <section>
+    <h2>Strictness</h2>
+    <div id="levels"></div>
+  </section>
+  <section>
+    <h2><label for="goal">Daily goal</label></h2>
+    <p>At most <strong id="goalValue"></strong> a day in feeds</p>
+    <input id="goal" type="range" min="15" max="120" step="15">
+    <p class="hint">Once you pass it, every new visit gets a nudge after 1 minute.</p>
+  </section>
+  <p class="hint">Private: Doom Breaker only sees which watched site is open and that you're scrolling. It never reads the page, and everything stays in this browser.</p>
+</main>
+<script type="module" src="popup.js"></script>
+</body>
+</html>
