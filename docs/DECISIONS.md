@@ -106,3 +106,7 @@ Two-week personal test on one level (Strict suggested), without changing setting
   mostly "if Android / else iOS". See [`IOS_SPEC.md`](IOS_SPEC.md).
 - **Recommended order:** finish the Android test first, then build iOS around the features that
   proved most effective.
+- **Chrome extension (December 2026):** the same ladder and timings for social sites on a
+  computer, for people who scroll in a browser. Loaded from the `chrome/` folder, not published.
+  Like Android, no sites are pre-selected and it never reads page content. See
+  [`chrome/README.md`](../chrome/README.md).

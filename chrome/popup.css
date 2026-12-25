@@ -1,0 +1,30 @@
+:root { color-scheme: light dark; --bg: #F4F9F1; --card: #E2EDDE; --text: #14251A; --soft: #43503F; --leaf: #2A8040; --over: #C2452D; --track: #C2CFBD; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0E1D14; --card: #1C3123; --text: #EDF5EA; --soft: #BFCDBA; --leaf: #6CC47C; --over: #E5735C; --track: #3B4C3D; } }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 360px; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, sans-serif; }
+main { max-width: 480px; margin: auto; padding: 16px; display: grid; gap: 12px; }
+header { display: flex; align-items: center; gap: 10px; }
+header img { border-radius: 9px; }
+h1 { font-size: 20px; margin: 0; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+p { margin: 0; }
+section { background: var(--card); border-radius: 14px; padding: 14px; }
+.hint, #left { color: var(--soft); font-size: 12px; margin-top: 6px; }
+#today { font-size: 26px; }
+.over { color: var(--over); }
+.bar { height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; margin: 8px 0; }
+.bar div { height: 100%; background: var(--leaf); }
+.bar div.over { background: var(--over); }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; }
+#week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; height: 104px; }
+#week div { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; font-size: 11px; color: var(--soft); }
+#week i { width: 100%; min-height: 2px; border-radius: 4px 4px 0 0; background: var(--leaf); }
+#week i.over { background: var(--over); }
+#sites { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+label { cursor: pointer; }
+#sites label, #levels label { display: flex; gap: 8px; align-items: center; padding: 4px 0; }
+#levels label { align-items: flex-start; padding: 6px 0; }
+#levels small { display: block; color: var(--soft); font-size: 12px; }
+input { accent-color: var(--leaf); }
+input[type=range] { width: 100%; margin: 8px 0 0; }

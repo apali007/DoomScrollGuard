@@ -13,6 +13,7 @@ the device.
 
 - **Android:** native Kotlin + Jetpack Compose, in the repo root (`app/`). Built and in daily use.
 - **iOS:** native Swift + SwiftUI on Apple's Screen Time API, in `ios/`. In progress.
+- **Chrome (desktop):** plain JavaScript extension, in `chrome/`. See `chrome/README.md`.
 
 ## Read before working
 | Doc | When |
@@ -22,7 +23,7 @@ the device.
 | `README.md` | Feature summary and strictness table. |
 | `docs/PRIVACY_POLICY.md` | Anything touching data, permissions or networking. |
 
-## Rules (both platforms)
+## Rules (all platforms)
 1. **Privacy is non-negotiable.**
    - No internet access, no servers, no accounts, no analytics or crash SDKs.
    - Never read screen content: Android runs with `canRetrieveWindowContent=false`, and iOS only
@@ -30,7 +31,8 @@ the device.
    - All data stays on the device.
 2. **One source of truth for numbers.** Strictness timings live in
    `app/src/main/java/com/doomscrollguard/engine/Strictness.kt`. If they change, update
-   `README.md` and `docs/IOS_SPEC.md` (section 3) **in the same change**, and iOS must match.
+   `README.md` and `docs/IOS_SPEC.md` (section 3) **in the same change**. iOS and
+   `chrome/engine.js` must match.
 3. **Tone:** calm, warm, never shaming. The user is always in control; we add a moment of
    thought, not punishment.
 4. **Simple over clever.** The product owner prefers fewer, clearer features. Removed on purpose:
@@ -45,7 +47,7 @@ the device.
 - **Roles:** the product owner decides what the app does, owns Android and reviews and merges.
   The iOS developer owns `ios/`.
 - **Tasks are GitHub Issues.** Reference the issue in the branch and the PR.
-- **Never push to `main`.** Create a branch (`ios/<topic>`, `android/<topic>`, `docs/<topic>`),
+- **Never push to `main`.** Create a branch (`ios/<topic>`, `android/<topic>`, `chrome/<topic>`, `docs/<topic>`),
   open a pull request and get it reviewed before merging.
 - **Keep PRs small and focused,** one feature or fix each.
 - **Stay in your lane.** iOS work doesn't modify Android code, and vice versa. If a change affects

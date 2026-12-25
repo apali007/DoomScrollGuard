@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Doom Breaker",
+  "version": "1.0.0",
+  "description": "Notices when you're doomscrolling and helps you stop. Scroll less. Touch grass.",
+  "minimum_chrome_version": "120",
+  "permissions": ["storage"],
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "Doom Breaker" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.instagram.com/*", "*://*.facebook.com/*", "*://*.youtube.com/*", "*://*.tiktok.com/*",
+        "*://x.com/*", "*://*.x.com/*", "*://*.twitter.com/*", "*://*.reddit.com/*",
+        "*://*.threads.net/*", "*://*.threads.com/*", "*://*.linkedin.com/*",
+        "*://*.pinterest.com/*", "*://*.snapchat.com/*", "*://bsky.app/*"
+      ],
+      "exclude_matches": ["*://music.youtube.com/*", "*://studio.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
