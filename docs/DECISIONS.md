@@ -110,3 +110,6 @@ Two-week personal test on one level (Strict suggested), without changing setting
   computer, for people who scroll in a browser. Loaded from the `chrome/` folder, not published.
   Like Android, no sites are pre-selected and it never reads page content. See
   [`chrome/README.md`](../chrome/README.md).
+- **iPhone through Orion (December 2026):** the Chrome extension, repackaged for the Orion browser.
+  It is free and doesn't expire, unlike installing a native app without a paid Apple account, but it
+  only covers sites opened in Orion. See [`orion/README.md`](../orion/README.md).

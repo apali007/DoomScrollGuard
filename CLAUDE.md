@@ -14,6 +14,8 @@ the device.
 - **Android:** native Kotlin + Jetpack Compose, in the repo root (`app/`). Built and in daily use.
 - **iOS:** native Swift + SwiftUI on Apple's Screen Time API, in `ios/`. In progress.
 - **Chrome (desktop):** plain JavaScript extension, in `chrome/`. See `chrome/README.md`.
+- **iPhone browser (Orion):** built from `chrome/` by `orion/build.py`. After changing `chrome/`,
+  rebuild it. See `orion/README.md`.
 
 ## Read before working
 | Doc | When |
