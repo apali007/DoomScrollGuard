@@ -16,3 +16,4 @@ keystore.properties
 *.aab
 .kotlin/
 docs/store/screenshots/originals/
+/orion/build/
